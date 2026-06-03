@@ -13,7 +13,7 @@ import {
   HelpCircle,
   Lightbulb,
   Sparkles,
-  Award,
+
   ChevronRight,
   RefreshCw,
   Rocket
@@ -269,11 +269,7 @@ export default function App() {
             </div>
           </div>
 
-          {/* GitHub deploy and share tip */}
-          <div className="flex items-center gap-1.5 bg-slate-900/60 border border-slate-800 px-3/1.5 py-1.5 rounded-full text-xs text-slate-350">
-            <Award className="w-3.5 h-3.5 text-indigo-400" />
-            <span>Código listo para Exportar a tu GitHub 🚀</span>
-          </div>
+
         </div>
       </header>
 
@@ -420,7 +416,7 @@ export default function App() {
                 </div>
               </div>
               <div className="text-[11px] font-mono text-slate-500">
-                Impulsado por Gemini 3.5 Flash ✨
+                Motor de Tutoría Inteligente ✨
               </div>
             </div>
 
@@ -517,15 +513,13 @@ export default function App() {
       </main>
 
       {/* FOOTER */}
-      <footer className="border-t border-slate-900 bg-slate-950 py-5 mt-10">
-        <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left">
-          <div className="text-slate-550 text-[11px] font-sans">
-            © 2026 Explorador de Computación • Educando desde los transistores hasta la nube virtual.
+      <footer className="border-t border-slate-900 bg-slate-950 py-6 mt-10">
+        <div className="max-w-7xl mx-auto px-4 flex flex-col items-center gap-3 text-center">
+          <div className="text-slate-400 text-[11px] font-sans">
+            Diseñado y desarrollado por <strong className="text-indigo-400">Jesús Emmanuel Jiménez Carlos</strong>
           </div>
-          <div className="flex gap-4 text-[11px] text-indigo-400 font-sans">
-            <span className="hover:underline">100% Código Abierto</span>
-            <span className="text-slate-700">•</span>
-            <span className="hover:underline">Exportable a tu GitHub</span>
+          <div className="text-slate-550 text-[10px] font-sans">
+            © {new Date().getFullYear()} Explorador de Computación. Todos los derechos reservados.
           </div>
         </div>
       </footer>
